@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:cc="http://creativecommons.org/ns#"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     height="128" width="128" viewBox="0 0 128 128">
+  <metadata>
+    <rdf:RDF>
+      <cc:Work rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>CopyMultipleURLs icon</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <style>
+    g:not(#color):not(:target),
+    g:target ~ #color {
+      display: none;
+    }
+    #current {
+      fill: context-fill rgb(91,91,102);
+    }
+    @media (prefers-color-scheme: dark) {
+      #color > use[href="#background"] {
+        fill: transparent;
+      }
+      #color > use[href="#board"],
+      #color > use[href="#clip"],
+      #current {
+        fill: context-fill rgb(251,251,254);
+      }
+    }
+  </style>
+  <symbol id="lines">
+    <rect x="12" y="24" width="60" height="14" rx="7"/>
+    <rect x="12" y="57" width="60" height="14" rx="7"/>
+    <rect x="12" y="90" width="60" height="14" rx="7"/>
+  </symbol>
+  <symbol id="arrow">
+    <path d="m84 38 34 26-34 26z"/>
+  </symbol>
+  <symbol id="outline">
+    <use href="#lines"/>
+    <use href="#arrow"/>
+  </symbol>
+  <symbol id="background">
+    <rect x="2" y="14" width="124" height="100" rx="14"/>
+  </symbol>
+  <symbol id="board">
+    <use href="#lines"/>
+  </symbol>
+  <symbol id="clip">
+    <use href="#arrow"/>
+  </symbol>
+  <g id="current">
+    <use href="#outline"/>
+  </g>
+  <g id="black" fill="#000">
+    <use href="#outline"/>
+  </g>
+  <g id="white" fill="#fff">
+    <use href="#outline"/>
+  </g>
+  <g id="dark" fill="rgb(91,91,102)">
+    <use href="#outline"/>
+  </g>
+  <g id="light" fill="rgb(251,251,254)">
+    <use href="#outline"/>
+  </g>
+  <g id="color">
+    <use href="#background" fill="#fff"/>
+    <use href="#board" fill="#002147"/>
+    <use href="#clip" fill="#e66000"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "name": "copymultipleurls",
+  "description": "Copy the URLs of the selected tabs to the clipboard. Fork of url2clipboard by asamuzaK.",
+  "license": "MPL-2.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "pack": "node scripts/pack-xpi.mjs"
+  },
+  "version": "16.0.1"
+}

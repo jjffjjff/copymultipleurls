@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title data-i18n="optionsTitle">CopyMultipleURLs - Options</title>
+    <link rel="icon" href="../img/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../css/options.css" />
+    <script src="../lib/purify/purify.min.js"></script>
+    <script src="../mjs/options.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <h1 data-i18n="optionsTitle">CopyMultipleURLs - Options</h1>
+    </header>
+    <main>
+      <form id="optionsForm">
+        <fieldset id="toolbarIcon" hidden>
+          <legend data-i18n="optionsToolbarIcon">Toolbar button icon</legend>
+          <p class="hint" data-i18n="optionsIconDetail">Choose the icon.</p>
+          <div class="icons">
+            <input type="radio" id="buttonIconColor" name="buttonIconRadio"
+                   value="icon-color-16.png" />
+            <label for="buttonIconColor" data-i18n="optionsIconColorLabel"
+                   aria-label="Color icon">
+              <img data-i18n="optionsIconColor" src="../img/icon.svg#color"
+                   alt="Color" />
+            </label>
+            <input type="radio" id="buttonIconBlack" name="buttonIconRadio"
+                   value="icon-black-16.png" />
+            <label for="buttonIconBlack" data-i18n="optionsIconBlackLabel"
+                   aria-label="Black icon">
+              <img data-i18n="optionsIconBlack" src="../img/icon.svg#black"
+                   alt="Black" />
+            </label>
+            <input type="radio" id="buttonIconDark" name="buttonIconRadio"
+                   value="icon-dark-16.png" />
+            <label for="buttonIconDark" data-i18n="optionsIconDarkLabel"
+                   aria-label="Dark icon">
+              <img id="iconDark" data-i18n="optionsIconDark"
+                   src="../img/icon.svg#dark" alt="Dark" />
+            </label>
+            <input type="radio" id="buttonIconLight" name="buttonIconRadio"
+                   value="icon-light-16.png" />
+            <label for="buttonIconLight" data-i18n="optionsIconLightLabel"
+                   aria-label="Light icon">
+              <img id="iconLight" data-i18n="optionsIconLight"
+                   src="../img/icon.svg#light" alt="Light" />
+            </label>
+            <input type="radio" id="buttonIconWhite" name="buttonIconRadio"
+                   value="icon-white-16.png" />
+            <label for="buttonIconWhite" data-i18n="optionsIconWhiteLabel"
+                   aria-label="White icon">
+              <img id="iconWhite" data-i18n="optionsIconWhite"
+                   src="../img/icon.svg#white" alt="White" />
+            </label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="formats">Formats</legend>
+          <p class="hint" data-i18n="optionsFormatsHint">
+            Ticked formats show up in the menu, in the order below. Each sample
+            is what two selected tabs put on the clipboard right now.
+          </p>
+          <ul class="formats">
+            <li>
+              <label class="row">
+                <input type="checkbox" id="URLOnly" checked="checked" />
+                <span class="row-title">URL only</span>
+              </label>
+              <pre class="sample" data-preview="URLOnly"></pre>
+            </li>
+            <li>
+              <label class="row">
+                <input type="checkbox" id="TextURL" checked="checked" />
+                <span class="row-title">Tab title + URL</span>
+              </label>
+              <label class="row sub">
+                <input type="checkbox" id="separateTextURL"
+                       data-sub-item-of="TextURL" />
+                <span class="row-title" data-i18n="optionsSeparateTextURL">
+                  Title and URL on separate lines
+                </span>
+              </label>
+              <pre class="sample" data-preview="TextURL"></pre>
+            </li>
+            <li>
+              <label class="row">
+                <input type="checkbox" id="TextOnly" checked="checked" />
+                <span class="row-title">Tab title only</span>
+              </label>
+              <pre class="sample" data-preview="TextOnly"></pre>
+            </li>
+            <li>
+              <label class="row">
+                <input type="checkbox" id="Markdown" checked="checked" />
+                <span class="row-title">Markdown</span>
+              </label>
+              <label class="row sub">
+                <input type="checkbox" id="includeTitleMarkdown"
+                       data-sub-item-of="Markdown" />
+                <span class="row-title" data-i18n="optionsIncludeTitleMarkdown">
+                  Add the title
+                </span>
+              </label>
+              <pre class="sample" data-preview="Markdown"></pre>
+            </li>
+            <li>
+              <label class="row">
+                <input type="checkbox" id="CSV" checked="checked" />
+                <span class="row-title">CSV</span>
+              </label>
+              <pre class="sample" data-preview="CSV"></pre>
+            </li>
+          </ul>
+          <details class="more">
+            <summary data-i18n="optionsMoreFormats">
+              Other formats (off by default)
+            </summary>
+            <ul class="formats">
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="HTMLPlain" />
+                  <span class="row-title">HTML (text/plain)</span>
+                </label>
+                <label class="row sub">
+                  <input type="checkbox" id="includeTitleHTMLPlain"
+                         data-sub-item-of="HTMLPlain" />
+                  <span class="row-title" data-i18n="optionsIncludeTitle">
+                    Add the title attribute
+                  </span>
+                </label>
+                <label class="row sub">
+                  <input type="checkbox" id="includeAttrHTMLPlain"
+                         data-sub-item-of="HTMLPlain" />
+                  <span class="row-title" data-i18n="optionsIncludeAttr">
+                    Add other attributes
+                  </span>
+                </label>
+                <span class="row sub related">
+                  <input type="text" id="attributesHTMLPlain"
+                         data-sub-item-of="HTMLPlain"
+                         aria-label="HTML (text/plain) attributes"
+                         placeholder="class=&quot;foo&quot; target=&quot;_blank&quot;" />
+                  <button id="saveAttributesHTMLPlain" type="button"
+                          data-i18n="optionsSave">
+                    Save
+                  </button>
+                </span>
+                <label class="row sub">
+                  <input type="checkbox" id="createTextFragmentsHTMLPlain"
+                         data-sub-item-of="HTMLPlain" />
+                  <span class="row-title"
+                        data-i18n="optionsCreateTextFragments">
+                    Link to the selected portion of text
+                  </span>
+                </label>
+                <pre class="sample" data-preview="HTMLPlain"></pre>
+              </li>
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="HTMLHyper" />
+                  <span class="row-title">HTML (text/html)</span>
+                </label>
+                <label class="row sub">
+                  <input type="checkbox" id="includeTitleHTMLHyper"
+                         data-sub-item-of="HTMLHyper" />
+                  <span class="row-title" data-i18n="optionsIncludeTitle">
+                    Add the title attribute
+                  </span>
+                </label>
+                <label class="row sub">
+                  <input type="checkbox" id="includeAttrHTMLHyper"
+                         data-sub-item-of="HTMLHyper" />
+                  <span class="row-title" data-i18n="optionsIncludeAttr">
+                    Add other attributes
+                  </span>
+                </label>
+                <span class="row sub related">
+                  <input type="text" id="attributesHTMLHyper"
+                         data-sub-item-of="HTMLHyper"
+                         aria-label="HTML (text/html) attributes"
+                         placeholder="class=&quot;foo&quot; target=&quot;_blank&quot;" />
+                  <button id="saveAttributesHTMLHyper" type="button"
+                          data-i18n="optionsSave">
+                    Save
+                  </button>
+                </span>
+                <label class="row sub">
+                  <input type="checkbox" id="createTextFragmentsHTMLHyper"
+                         data-sub-item-of="HTMLHyper" />
+                  <span class="row-title"
+                        data-i18n="optionsCreateTextFragments">
+                    Link to the selected portion of text
+                  </span>
+                </label>
+                <pre class="sample" data-preview="HTMLHyper"></pre>
+              </li>
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="BBCode" />
+                  <span class="row-title">BBCode</span>
+                </label>
+                <pre class="sample" data-preview="BBCode"></pre>
+              </li>
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="Textile" />
+                  <span class="row-title">Textile</span>
+                </label>
+                <pre class="sample" data-preview="Textile"></pre>
+              </li>
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="AsciiDoc" />
+                  <span class="row-title">AsciiDoc</span>
+                </label>
+                <pre class="sample" data-preview="AsciiDoc"></pre>
+              </li>
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="MediaWiki" />
+                  <span class="row-title">MediaWiki</span>
+                </label>
+                <pre class="sample" data-preview="MediaWiki"></pre>
+              </li>
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="DokuWiki" />
+                  <span class="row-title">DokuWiki</span>
+                </label>
+                <pre class="sample" data-preview="DokuWiki"></pre>
+              </li>
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="Jira" />
+                  <span class="row-title">Jira</span>
+                </label>
+                <pre class="sample" data-preview="Jira"></pre>
+              </li>
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="reStructuredText" />
+                  <span class="row-title">reStructuredText</span>
+                </label>
+                <pre class="sample" data-preview="reStructuredText"></pre>
+              </li>
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="LaTeX" />
+                  <span class="row-title">LaTeX</span>
+                </label>
+                <pre class="sample" data-preview="LaTeX"></pre>
+              </li>
+              <li>
+                <label class="row">
+                  <input type="checkbox" id="OrgMode" />
+                  <span class="row-title">Org Mode</span>
+                </label>
+                <pre class="sample" data-preview="OrgMode"></pre>
+              </li>
+            </ul>
+          </details>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="onCopySettings">When copying</legend>
+          <ul class="formats">
+            <li>
+              <label class="row">
+                <input type="checkbox" id="cleanUrls" checked="checked" />
+                <span class="row-body">
+                  <span class="row-title" data-i18n="optionsCleanUrls">
+                    Drop tracking parameters
+                  </span>
+                  <span class="hint" data-i18n="optionsCleanUrlsDetail">
+                    Removes utm_*, fbclid, gclid, msclkid and similar from every
+                    copied URL. Other parameters and the hash stay.
+                  </span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </fieldset>
+      </form>
+      <section class="about">
+        <h2 data-i18n="optionsAbout">About</h2>
+        <p>
+          This is a fork of
+          <a href="https://github.com/asamuzaK/url2clipboard">url2clipboard by asamuzaK</a>,
+          under MPL-2.0, by
+          <a href="https://github.com/jjffjjff">jjffjjff</a>.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

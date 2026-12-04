@@ -1,0 +1,406 @@
+{
+  "extensionLocale": {
+    "message": "en"
+  },
+  "extensionDescription": {
+    "message": "Copy the URLs of the selected tabs to the clipboard as URL, text, Markdown or CSV."
+  },
+  "extensionName": {
+    "message": "CopyMultipleURLs"
+  },
+  "extensionShortName": {
+    "message": "CopyMultipleURLs"
+  },
+  "commandCopyCSV": {
+    "message": "Copy as CSV"
+  },
+  "commandCopyMarkdown": {
+    "message": "Copy as Markdown"
+  },
+  "commandCopyTextOnly": {
+    "message": "Copy Text"
+  },
+  "commandCopyTextURL": {
+    "message": "Copy Text & URL"
+  },
+  "commandCopyURLOnly": {
+    "message": "Copy URL"
+  },
+  "copyAllTabsURL": {
+    "message": "Copy all tabs"
+  },
+  "copyAllTabsURL_key": {
+    "message": "Copy &all tabs",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "(&A)"
+      }
+    }
+  },
+  "copyAllTabsURL_format": {
+    "message": "Copy All Tabs URLs as $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      }
+    }
+  },
+  "copyAllTabsURL_format_key": {
+    "message": "Copy &All Tabs URLs as $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      },
+      "key": {
+        "content": "$2",
+        "example": "(&A)"
+      }
+    }
+  },
+  "copyLinkURL": {
+    "message": "Copy Link URL"
+  },
+  "copyLinkURL_key": {
+    "message": "&Copy Link URL",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "(&C)"
+      }
+    }
+  },
+  "copyLinkURL_format": {
+    "message": "Copy Link URL as $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      }
+    }
+  },
+  "copyLinkURL_format_key": {
+    "message": "&Copy Link URL as $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      },
+      "key": {
+        "content": "$2",
+        "example": "(&C)"
+      }
+    }
+  },
+  "copyPageURL": {
+    "message": "Copy Page URL"
+  },
+  "copyPageURL_key": {
+    "message": "&Copy Page URL",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "(&C)"
+      }
+    }
+  },
+  "copyPageURL_format": {
+    "message": "Copy Page URL as $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      }
+    }
+  },
+  "copyPageURL_format_key": {
+    "message": "&Copy Page URL as $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      },
+      "key": {
+        "content": "$2",
+        "example": "(&C)"
+      }
+    }
+  },
+  "copyTabsURL": {
+    "message": "Copy Selected Tabs URLs"
+  },
+  "copyTabsURL_key": {
+    "message": "Copy &Selected Tabs URLs",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "(&S)"
+      }
+    }
+  },
+  "copyTabsURL_format": {
+    "message": "Copy Selected Tabs URLs as $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      }
+    }
+  },
+  "copyTabsURL_format_key": {
+    "message": "Copy &Selected Tabs URLs as $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      },
+      "key": {
+        "content": "$2",
+        "example": "(&S)"
+      }
+    }
+  },
+  "copyTabsHeader": {
+    "message": "Copy selected tabs"
+  },
+  "copyTabURL": {
+    "message": "Copy only current tab"
+  },
+  "copyTabURL_key": {
+    "message": "Copy only c&urrent tab",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "(&T)"
+      }
+    }
+  },
+  "copyTabURL_format": {
+    "message": "Copy Tab URL as $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      }
+    }
+  },
+  "copyTabURL_format_key": {
+    "message": "Copy &Tab URL as $FORMAT$",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      },
+      "key": {
+        "content": "$2",
+        "example": "(&T)"
+      }
+    }
+  },
+  "formats": {
+    "message": "Formats"
+  },
+  "onCopySettings": {
+    "message": "When copying"
+  },
+  "openOptions_key": {
+    "message": "Op&tions",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "(&T)"
+      }
+    }
+  },
+  "optionsAttributesDetail": {
+    "message": "`onxxx` attributes will be ignored."
+  },
+  "optionsContribute": {
+    "message": "Contribute:"
+  },
+  "optionsCreateTextFragments": {
+    "message": "Link to the selected portion of text"
+  },
+  "optionsEnableFormatDetail": {
+    "message": "Show $FORMAT$ menu item in the context menu.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      }
+    }
+  },
+  "optionsIconBlack": {
+    "message": ""
+  },
+  "optionsIconBlack_alt": {
+    "message": "Black"
+  },
+  "optionsIconBlackLabel": {
+    "message": ""
+  },
+  "optionsIconBlackLabel_ariaLabel": {
+    "message": "Black Icon"
+  },
+  "optionsIconColor": {
+    "message": ""
+  },
+  "optionsIconColor_alt": {
+    "message": "Color"
+  },
+  "optionsIconColorLabel": {
+    "message": ""
+  },
+  "optionsIconColorLabel_ariaLabel": {
+    "message": "Color Icon"
+  },
+  "optionsIconDark": {
+    "message": ""
+  },
+  "optionsIconDark_alt": {
+    "message": "Dark"
+  },
+  "optionsIconDarkLabel": {
+    "message": ""
+  },
+  "optionsIconDarkLabel_ariaLabel": {
+    "message": "Dark Icon"
+  },
+  "optionsIconDetail": {
+    "message": "Choose the icon."
+  },
+  "optionsIconLight": {
+    "message": ""
+  },
+  "optionsIconLight_alt": {
+    "message": "Light"
+  },
+  "optionsIconLightLabel": {
+    "message": ""
+  },
+  "optionsIconLightLabel_ariaLabel": {
+    "message": "Light Icon"
+  },
+  "optionsIconWhite": {
+    "message": ""
+  },
+  "optionsIconWhite_alt": {
+    "message": "White"
+  },
+  "optionsIconWhiteLabel": {
+    "message": ""
+  },
+  "optionsIconWhiteLabel_ariaLabel": {
+    "message": "White Icon"
+  },
+  "optionsIncludeAttr": {
+    "message": "Add other attributes"
+  },
+  "popupAllTabs": {
+    "message": "Copy all tabs"
+  },
+  "popupSelectedTabs": {
+    "message": "Copy selected tabs"
+  },
+  "optionsCleanUrls": {
+    "message": "Drop tracking parameters"
+  },
+  "optionsCleanUrlsDetail": {
+    "message": "Removes utm_*, fbclid, gclid, msclkid and similar from every copied URL. Other parameters and the hash stay."
+  },
+  "optionsIncludeTitleMarkdown": {
+    "message": "Add the title"
+  },
+  "optionsIncludeTitle": {
+    "message": "Add the title attribute"
+  },
+  "optionsLabel": {
+    "message": "Options"
+  },
+  "optionsPromptContent": {
+    "message": "Edit contents when copying"
+  },
+  "optionsPromptContentDetail": {
+    "message": "If enabled, prompt window will appear when copying and you can edit content text of the link. Note that in privileged URLs, the prompt window may not appear so that you may not be able to edit."
+  },
+  "optionsSave": {
+    "message": "Save"
+  },
+  "optionsSeparateTextURL": {
+    "message": "Title and URL on separate lines"
+  },
+  "optionsTextOutputOnlyTextLabel": {
+    "message": "Copy only text"
+  },
+  "optionsTextOutputOnlyUrlLabel": {
+    "message": "Copy only URL"
+  },
+  "optionsTextOutputTextUrlLabel": {
+    "message": "Copy text and URL"
+  },
+  "optionsTitle": {
+    "message": "CopyMultipleURLs - Options"
+  },
+  "optionsToolbarIcon": {
+    "message": "Toolbar Button Icon"
+  },
+  "optionsWebsite": {
+    "message": "Support site:"
+  },
+  "userInput": {
+    "message": "Edit content text of the $FORMAT$ link",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "Markdown"
+      }
+    }
+  },
+  "optionsFormatsHint": {
+    "description": "Options page, fork only.",
+    "message": "Ticked formats show up in the menu, in the order below. Each sample is what two selected tabs put on the clipboard right now."
+  },
+  "optionsMoreFormats": {
+    "description": "Options page, fork only.",
+    "message": "Other formats (off by default)"
+  },
+  "optionsAbout": {
+    "description": "Options page, fork only.",
+    "message": "About"
+  },
+  "commandCopyAsciiDoc": {
+    "message": "Copy as AsciiDoc"
+  },
+  "commandCopyBBCode": {
+    "message": "Copy as BBCode"
+  },
+  "commandCopyDokuWiki": {
+    "message": "Copy as DokuWiki"
+  },
+  "commandCopyHTMLHyper": {
+    "message": "Copy as HTML (text/html)"
+  },
+  "commandCopyHTMLPlain": {
+    "message": "Copy as HTML (text/plain)"
+  },
+  "commandCopyJira": {
+    "message": "Copy as Jira"
+  },
+  "commandCopyLaTeX": {
+    "message": "Copy as LaTeX"
+  },
+  "commandCopyMediaWiki": {
+    "message": "Copy as MediaWiki"
+  },
+  "commandCopyOrgMode": {
+    "message": "Copy as Org Mode"
+  },
+  "commandCopyreStructuredText": {
+    "message": "Copy as reStructuredText"
+  },
+  "commandCopyTextile": {
+    "message": "Copy as Textile"
+  }
+}

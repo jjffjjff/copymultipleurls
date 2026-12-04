@@ -1,0 +1,255 @@
+@charset "UTF-8";
+
+/**
+ * options.css
+ */
+
+:root {
+  --accent: rgb(0 97 224);
+  --border: rgb(0 0 0 / 15%);
+  --code-background: rgb(0 0 0 / 5%);
+  --muted: rgb(91 91 102);
+  --page-background: rgb(255 255 255);
+  --page-color: rgb(21 20 26);
+  --surface: rgb(249 249 251);
+
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  max-width: 46rem;
+  background-color: var(--page-background);
+  color: var(--page-color);
+  font-family: system-ui, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+pre {
+  margin: 0;
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+h1::before {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  background-image: url("../img/icon.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  content: "";
+}
+
+h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+
+main {
+  margin-top: 2rem;
+}
+
+fieldset {
+  margin: 0 0 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.5rem 1.25rem 1.25rem;
+  background-color: var(--surface);
+}
+
+legend {
+  padding: 0 0.4rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.hint {
+  display: block;
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+fieldset > .hint {
+  margin-bottom: 0.75rem;
+  max-width: 32rem;
+}
+
+.formats {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.formats > li + li {
+  border-top: 1px solid var(--border);
+}
+
+.formats > li {
+  padding: 0.6rem 0;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  cursor: pointer;
+}
+
+.row + .row,
+.row + .related {
+  margin-top: 0.4rem;
+}
+
+.row > input[type="checkbox"] {
+  margin: 0.2rem 0 0;
+  accent-color: var(--accent);
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+}
+
+.row-body {
+  display: flex;
+  flex-flow: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.row-title {
+  font-weight: 500;
+}
+
+.sample {
+  margin: 0.4rem 0 0 1.6rem;
+  border-radius: 6px;
+  padding: 0.4rem 0.55rem;
+  background-color: var(--code-background);
+  color: var(--muted);
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.sub {
+  margin-left: 1.6rem;
+}
+
+.sub .row-title {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.sample:empty {
+  display: none;
+}
+
+.related {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: 1.6rem;
+}
+
+input[type="text"] {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.25rem 0.4rem;
+  min-width: 0;
+  flex: 1 1 auto;
+  background-color: var(--page-background);
+  color: inherit;
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+}
+
+button {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.25rem 0.75rem;
+  background-color: var(--page-background);
+  color: inherit;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--accent);
+}
+
+.more {
+  margin-top: 1rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+}
+
+.more > summary {
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icons > label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  width: 2.2rem;
+  height: 2.2rem;
+  cursor: pointer;
+}
+
+.icons img {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+.about {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.about p {
+  margin: 0.2rem 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: rgb(0 221 255);
+    --border: rgb(255 255 255/ 15%);
+    --code-background: rgb(255 255 255 / 7%);
+    --muted: rgb(191 191 201);
+    --page-background: rgb(28 27 34);
+    --page-color: rgb(251 251 254);
+    --surface: rgb(35 34 43);
+  }
+
+  h1::before {
+    background-image: url("../img/icon.svg#light");
+  }
+}
