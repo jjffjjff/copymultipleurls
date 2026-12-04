@@ -7,5 +7,5 @@
   "scripts": {
     "pack": "node scripts/pack-xpi.mjs"
   },
-  "version": "16.0.1"
+  "version": "16.0.2"
 }
